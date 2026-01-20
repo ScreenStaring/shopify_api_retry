@@ -5,6 +5,8 @@
 Simple Ruby module to retry a [`ShopifyAPI` request](https://github.com/Shopify/shopify_api) if rate-limited or other errors
 occur. Works with the REST and GraphQL APIs.
 
+**If you don't need REST support [use `ShopifyAPI::GraphQL::Tiny`](https://github.com/ScreenStaring/shopify_api-graphql-tiny) instead.**
+
 ## Installation
 
 Bundler:
